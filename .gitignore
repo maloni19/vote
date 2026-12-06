@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+.env
+*.log
+frontend/node_modules
+backend/node_modules
+blockchain/node_modules
+blockchain/artifacts
+blockchain/cache
+backend/data/voters.json
